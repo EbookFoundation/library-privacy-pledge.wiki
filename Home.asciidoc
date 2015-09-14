@@ -5,8 +5,11 @@ Welcome to the library-privacy-pledge wiki!
 Q: What is HTTPS and what do we need to implement it?::
 
     A: When you use the web, your browser software communicates with a server computer through the internet. The messages back and forth pass through a series of computers (network nodes) that work together to pass messages. Depending on where you and the server are, there might be 5 computers in that chain, or there might be 50, each possibly owned by a different service provider. When a website uses HTTP, the content of these messages is open to inspection by each intermediate computer- like a postcard sent through the postal system, as well as by any other computer that shares a network those computers. If you’re connecting to the internet over wifi in a coffee shop, everyone else in the coffee shop can see the messages, too.
+
     When a website uses HTTPS, the messages between your browser software and the server are encrypted so that none of the intermediate  network nodes can see the content of the messages. It’s like sending sealed envelopes through the postal system.
+
     Your web site and other library services may be sending sensitive patron data across the internet: often bar codes and passwords, but sometimes also catalog searches, patron names, contact information, and reading records. This kind of data ought to be inside a sealed envelope, not exposed on a postcard.
+
     Most web server software supports HTTPS, but to implement it, you’ll need to get a certificate signed by a recognized authority. The certificate is used to verify that you are who you say you are. Certificates have added cost to HTTPS, but the Electronic Frontier Foundation is implementing a certificate authority that will give out certificates at no charge. To find out more, go to https://letsencrypt.org/[Let’s Encrypt].
 
 
@@ -16,64 +19,64 @@ Q: Why the focus on HTTPS?::
 
 Q. Is HTTPS really immune to eavesdropping?::
 
-    A. While HTTPS, when properly implemented, is a strong protection against eavesdropping and malicious content insertion during data transmission, there are other ways that attacks can occur. Privacy and security improvements will be an ongoing process. But HTTP has no protections at all against eavesdropping, so HTTPS is a vast improvement.
+    A: While HTTPS, when properly implemented, is a strong protection against eavesdropping and malicious content insertion during data transmission, there are other ways that attacks can occur. Privacy and security improvements will be an ongoing process. But HTTP has no protections at all against eavesdropping, so HTTPS is a vast improvement.
 
 Q. Isn’t HTTPS more about security than it is about privacy?::
 
-    A. Implementing HTTPS doesn’t result in privacy by itself. If libraries, publishers and vendors collect and share personal data about library patrons, it won’t make any difference if they use HTTPS. But if they don’t use HTTPS, the data will get collected and shared by third parties no matter what they do. That’s why converting to HTTPS is just a first step towards improving privacy in libraries.
+    A: Implementing HTTPS doesn’t result in privacy by itself. If libraries, publishers and vendors collect and share personal data about library patrons, it won’t make any difference if they use HTTPS. But if they don’t use HTTPS, the data will get collected and shared by third parties no matter what they do. That’s why converting to HTTPS is just a first step towards improving privacy in libraries.
 
 Q. How can my library/organization/company add our names to the list of signatories?::
 
-    A. Email us at pledge@libraryfreedomproject.org. Please give us contact info so we can verify your participation.
+    A: Email us at pledge@libraryfreedomproject.org. Please give us contact info so we can verify your participation.
  
 Q. Is this the same as HTTPS Everywhere?::
 
-    A. No, that's a browser plug-in which enforces use of HTTPS.
+    A: No, that's a browser plug-in which enforces use of HTTPS.
  
-Q. My Library won't be able to meet the 6-month implementation deadline. Can we add our name to the list once we've completed implementation?::
+Q: My Library won't be able to meet the 6-month implementation deadline. Can we add our name to the list once we've completed implementation?::
 
-    A. Of course! If there’s a date you’re willing to commit to, let us know.
+    A: Of course! If there’s a date you’re willing to commit to, let us know.
 
-Q. We’re not sure if we have the technical expertise to implement HTTPS on our own. Can the Library Freedom Project help us?::
+Q: We’re not sure if we have the technical expertise to implement HTTPS on our own. Can the Library Freedom Project help us?::
 
-    A. We’ve had a number of people with technical skills ask us how they can help libraries improve privacy. Send us an email at pledge@libraryfreedomproject.org and we’ll try to connect you.
+    A: We’ve had a number of people with technical skills ask us how they can help libraries improve privacy. Send us an email at pledge@libraryfreedomproject.org and we’ll try to connect you.
  
-Q. A local school uses an internet filter that blocks https websites to meet legal requirements. Can we sign the pledge and continue to serve them?::
+Q: A local school uses an internet filter that blocks https websites to meet legal requirements. Can we sign the pledge and continue to serve them?::
 
-    A. Most of the filtering solutions include options that will whitelist important services. Work with the school in question to implement a work-around.
+    A: Most of the filtering solutions include options that will whitelist important services. Work with the school in question to implement a work-around.
 
-Q. What else can I read about libraries using HTTPS?::
+Q: What else can I read about libraries using HTTPS?::
 
-    A. The Electronic Frontier Foundation has published https://www.eff.org/deeplinks/2015/05/what-every-librarian-needs-know-about-https[What Every Librarian Needs to Know About HTTPS].
+    A: The Electronic Frontier Foundation has published https://www.eff.org/deeplinks/2015/05/what-every-librarian-needs-know-about-https[What Every Librarian Needs to Know About HTTPS].
 
-Q. How do I know if I have implemented HTTPS correctly?::
+Q: How do I know if I have implemented HTTPS correctly?::
 
-    A. The developers behind the “Let’s Encrypt” initiative are https://letsencrypt.org/howitworks/[ensuring] that best practices are used in setting up the HTTPS configuration.  If you are deploying HTTPS on your own, we encourage you to use the Qualys SSL Labs https://www.ssllabs.com/ssltest/index.html[SSL Server Test] service to review the performance of your implementation.  You should strive for at least a “B” rating with no major security vulnerabilities identified in the scan.
+    A: The developers behind the “Let’s Encrypt” initiative are https://letsencrypt.org/howitworks/[ensuring] that best practices are used in setting up the HTTPS configuration.  If you are deploying HTTPS on your own, we encourage you to use the Qualys SSL Labs https://www.ssllabs.com/ssltest/index.html[SSL Server Test] service to review the performance of your implementation.  You should strive for at least a “B” rating with no major security vulnerabilities identified in the scan.
 
-Q. Our library subscribes to over 200 databases only a fraction of them currently delivered via https. We might be able to say we will not sign new contracts but the renewal requirement could be difficult for an academic library like ours. Can we sign the pledge?::
+Q: Our library subscribes to over 200 databases only a fraction of them currently delivered via https. We might be able to say we will not sign new contracts but the renewal requirement could be difficult for an academic library like ours. Can we sign the pledge?::
 
-    A. No one is going to penalize libraries that aren’t able to fully implement their pledge. As an alternative, it might be a good idea to clearly label for users the small number of insecure library resources that remain after 2016 as being subject to surveillance.
+    A: No one is going to penalize libraries that aren’t able to fully implement their pledge. As an alternative, it might be a good idea to clearly label for users the small number of insecure library resources that remain after 2016 as being subject to surveillance.
 
-Q. Our company provides a number of different services. Some of them will not be converted to HTTPS by 2016. Can we sign the pledge on behalf of our converted services?::
+Q: Our company provides a number of different services. Some of them will not be converted to HTTPS by 2016. Can we sign the pledge on behalf of our converted services?::
 
-    A. The pledge is meant to support services that implement HTTPS, not to penalize companies that offer non-HTTPS services. Please sign the pledge at whatever granularity you feel is appropriate.
+    A: The pledge is meant to support services that implement HTTPS, not to penalize companies that offer non-HTTPS services. Please sign the pledge at whatever granularity you feel is appropriate.
 
 
-Q. What does it mean to “require” HTTPS?::
+Q: What does it mean to “require” HTTPS?::
 
-    A. If you have been using HTTP, links to your website will start with “http://”. We don’t want these links to break! Your server should redirect these links to the corresponding https://… link. Although will still be some leakage of user data when they use the http link, content and subsequent links will run over https. If you want to plug this leakage, too, consider implementing https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security[HSTS, HTTP Strict Transport Security]. Facebook has written https://www.facebook.com/notes/facebook-engineering/secure-browsing-by-default/10151590414803920[an informative article about their transition to HTTPS] which discusses many of these issues.
+    A: If you have been using HTTP, links to your website will start with “http://”. We don’t want these links to break! Your server should redirect these links to the corresponding https://… link. Although will still be some leakage of user data when they use the http link, content and subsequent links will run over https. If you want to plug this leakage, too, consider implementing https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security[HSTS, HTTP Strict Transport Security]. Facebook has written https://www.facebook.com/notes/facebook-engineering/secure-browsing-by-default/10151590414803920[an informative article about their transition to HTTPS] which discusses many of these issues.
 
-Q. I/We can contribute to the effort in a way that isn’t covered well by the pledges. Can I add another pledge?::
+Q: I/We can contribute to the effort in a way that isn’t covered well by the pledges. Can I add another pledge?::
 
-    A. We want to keep this simple, but we welcome your support. Email us with your individualized statement, and we may include it on our website when signatories are announced.
+    A: We want to keep this simple, but we welcome your support. Email us with your individualized statement, and we may include it on our website when signatories are announced.
 
-Q. Our library supports the general direction of the Pledge, but for uninteresting reasons we can’t sign or endorse it. Will we be somehow labelled a “bad” library?::
+Q: Our library supports the general direction of the Pledge, but for uninteresting reasons we can’t sign or endorse it. Will we be somehow labelled a “bad” library?::
 
-    A. Everyone should recognize that many libraries may not be able to raise their voices in this way. We hope that they are able to benefit nonetheless.
+    A: Everyone should recognize that many libraries may not be able to raise their voices in this way. We hope that they are able to benefit nonetheless.
 
-Q. Our library runs EZProxy, a re-writing proxy server, to handle remote use of library resources. Are there special considerations we should know about?::
+Q: Our library runs EZProxy, a re-writing proxy server, to handle remote use of library resources. Are there special considerations we should know about?::
 
-    A. It’s very important that you at least force HTTPS for the EZProxy login. You can do this with a Let’s Encrypt certificate. But to work for large numbers of secure resources, EZProxy needs a “wildcard” certificate, which is NOT supported by Let’s Encrypt. EZProxy will then use HTTPS “end-to-end” for HTTPS resource. It will not use HTTPS for insecure resources, which is the correct behavior. EZProxy logs can contain privacy-implicating data, and should be handled accordingly.
+    A: It’s very important that you at least force HTTPS for the EZProxy login. You can do this with a Let’s Encrypt certificate. But to work for large numbers of secure resources, EZProxy needs a “wildcard” certificate, which is NOT supported by Let’s Encrypt. EZProxy will then use HTTPS “end-to-end” for HTTPS resource. It will not use HTTPS for insecure resources, which is the correct behavior. EZProxy logs can contain privacy-implicating data, and should be handled accordingly.
 
 
 
