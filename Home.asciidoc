@@ -79,3 +79,7 @@ Q: Our library runs EZProxy, a re-writing proxy server, to handle remote use of 
 Q: Our company uses https in all places where PII(Personally Identifiable Information) is being transmitted. Would we be eligible to participate in the pledge?::
 
     A: All services should be accessible securely (via HTTPS), not just just those transmitting PII, like logins. Otherwise a user's search terms are exposed and cookies can be stolen by anyone with access to the network, (wifi in a coffee shop, for example). If your company has implemented HTTPS for logins, it obviously has certificates in place, and clearly it's moving in the right direction. It's easy to make mistakes in a partial implementation. We hope your company, having made a good start, will show its commitment to finishing the job of securing its service.
+
+Q: I've heard that HTTPS causes a slowdown in web page delivery. Is that true?::
+
+    A: There's a good discussion of HTTP vs. HTTPS performance on http://stackoverflow.com/questions/149274/http-vs-https-performance[Stack Overflow]. TL;DR: If you serve a lot of small static pieces of content, performance of HTTPS will be significantly slower than HTTP. If you serve large, dynamic resources, the difference is probably negligible. But since HTTPS blocks content surveillance, HTTPS won't be delayed by relay nodes that are trying to see what's going through.
