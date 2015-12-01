@@ -83,3 +83,7 @@ Q: Our company uses https in all places where PII(Personally Identifiable Inform
 Q: I've heard that HTTPS causes a slowdown in web page delivery. Is that true?::
 
     A: There's a good discussion of HTTP vs. HTTPS performance on http://stackoverflow.com/questions/149274/http-vs-https-performance[Stack Overflow]. TL;DR: If you serve a lot of small static pieces of content, performance of HTTPS will be significantly slower than HTTP. If you serve large, dynamic resources, the difference is probably negligible. But since HTTPS blocks content surveillance, HTTPS won't be delayed by relay nodes that are trying to see what's going through.
+
+Q: How can I tell if HTTPS is implemented properly?::
+
+   A: First, try out a site with a URL starting with "https::". If you're using Chrome, there will be a green lock icon next the the URL. Other colors may indicate a problem. In Safari or Firefox, look for a gray lock icon. If you also want to check for the best security, you can use the https://www.ssllabs.com/ssltest/[SSL Server Test], which gives letter grades for any website. Unfortunately there are more often library and academic sites in the right column (recent worst) than in the middle (recent best).
