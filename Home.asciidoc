@@ -87,3 +87,11 @@ Q: I've heard that HTTPS causes a slowdown in web page delivery. Is that true?::
 Q: How can I tell if HTTPS is implemented properly?::
 
    A: First, try out a site with a URL starting with "https::". If you're using Chrome, there will be a green lock icon next the the URL. Other colors may indicate a problem. In Safari or Firefox, look for a gray lock icon. If you also want to check for the best security, you can use the https://www.ssllabs.com/ssltest/[SSL Server Test], which gives letter grades for any website. Unfortunately there are more often library and academic sites in the right column (recent worst) than in the middle (recent best).
+
+Q: One of our vendors has a "legacy" publishing system and can't commit to a date for switching to HTTPS. Can we still sign the pledge?
+
+  A: We're asking for a "best effort" to meet deadlines. Everyone should understand that unexpected delays will occur in any complex development project. If you're convinced that the vendor is making a good-faith best effort to make the switch, then don't let working with that vendor stop you from signing the pledge.
+
+Q: Our company has been making acquisitions. If a newly acquired product doesn't use HTTPS, how does the pledge apply?
+
+  A: Add the new product to your pledge as soon as possible, but not sooner! None of us can or should make promises about future hypotheticals.
