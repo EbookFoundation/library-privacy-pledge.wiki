@@ -95,3 +95,7 @@ Q: One of our vendors has a "legacy" publishing system and can't commit to a dat
 Q: Our company has been making acquisitions. If a newly acquired product doesn't use HTTPS, how does the pledge apply?
 
   A: Add the new product to your pledge as soon as possible, but not sooner! None of us can or should make promises about future hypotheticals.
+
+Q: Is the Pledge still accepting new endorsements?
+
+ A: Yes! In July 2016, we changed the text of the pledge so the calendar makes sense for new pledgers.
